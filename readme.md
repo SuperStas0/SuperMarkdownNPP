@@ -73,7 +73,7 @@ Run `build.bat [-c] [-i] [-r] [-n] [-h]`. Flags combine in any order, e.g. `buil
 Build output: `bin\Release\net8.0-windows\`
 
 # License
-- [MIT](LICENSE.md)
+- [GPL-3.0-or-later](LICENSE.md)
 - Markdig (BSD-2-Clause)
 - Microsoft.Web.WebView2 (BSD-3-Clause)
 - Gitea (MIT)
